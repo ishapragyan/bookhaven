@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../search/search_screen.dart';
-import 'package:bookhaven/features/hotels//hotels_screen.dart';
+import '../hotels//hotels_screen.dart';
 import 'widgets/home_header.dart';
 import 'widgets/search_bar_widget.dart';
 import 'widgets/featured_section.dart';

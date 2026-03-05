@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'hotel_card.dart';
 
 class FeaturedSection extends StatelessWidget {
   const FeaturedSection({super.key});
@@ -7,30 +8,16 @@ class FeaturedSection extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const Text(
-          'Featured Hotels',
-          style: TextStyle(
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
+      children: [SizedBox(
+        height: 210,
+        child: ListView(
+          scrollDirection: Axis.horizontal,
+          children: List.generate(
+            5,
+                (index) => const HotelCard(),
           ),
         ),
-        const SizedBox(height: 15),
-        Container(
-          height: 120,
-          width: double.infinity,
-          decoration: BoxDecoration(
-            color: Colors.blue,
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: const Center(
-            child: Text(
-              'Hotel Card UI Coming Soon',
-              style: TextStyle(color: Colors.white),
-            ),
-          ),
-        ),
-      ],
+      ),],
     );
   }
 }
